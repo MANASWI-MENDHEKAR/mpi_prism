@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#D2691E"                # Terracotta for accents
+backgroundColor = "#F3E9DC"             # Warm sand for main background
+secondaryBackgroundColor = "#D8C4B0"    # Clay beige for containers
+textColor = "#3B2F2F"                   # Rich brown-gray for readability
+font = "sans serif"
